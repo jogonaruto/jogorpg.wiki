@@ -5,7 +5,7 @@ A Hinata é uma personagem muito popular e também um dos ninjas que os jogadore
 
 O nome completo de Hinata é Hinata Hyuga. Ela é uma ninja da Aldeia da Folha que pertence ao famoso Clã Hyuga e possui o byakugan, um kekkei genkai herdado pelos membros do Clã Hyuga. 
 
-Desde pequena que Hinata gosta de Naruto Uzumaki mas ela é muito envergonhada, então, geralmente fica vendo [naruto](http://naruto.oasgames.com/pt/) à distância, não se atrevendo a falar com ele. No início da série, Hinata aparenta uma grande falta de autoconfiança e desiste com facilidade. No Exame Chuunin ela enfrentou Neji. Quando viu Naruto a apoiando ela se sentiu encorajada a se desafiar a si mesma. Mesmo tendo acabado por perder o combate ela não fugiu, enfrentou o seu oponente com coragem. Com o desenvolvimento da história, Hinata se torna forte e autoconfiante, nunca se deixando derrotar; verdadeiramente uma kunoichi excepcional.
+Desde pequena que Hinata gosta de Naruto Uzumaki mas ela é muito envergonhada, então, geralmente fica vendo **[naruto](http://naruto.oasgames.com/pt/)** à distância, não se atrevendo a falar com ele. No início da série, Hinata aparenta uma grande falta de autoconfiança e desiste com facilidade. No Exame Chuunin ela enfrentou Neji. Quando viu Naruto a apoiando ela se sentiu encorajada a se desafiar a si mesma. Mesmo tendo acabado por perder o combate ela não fugiu, enfrentou o seu oponente com coragem. Com o desenvolvimento da história, Hinata se torna forte e autoconfiante, nunca se deixando derrotar; verdadeiramente uma kunoichi excepcional.
 
 Apresentação das habilidades de Hinata:
 
