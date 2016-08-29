@@ -5,7 +5,7 @@ Passivo 2: Sabedoria de Cura
 Passivo 3: Jutsu Clone de Água
 ![jogo do naruto](https://scontent-gru2-1.xx.fbcdn.net/t31.0-8/14066383_1653962901583498_773230711485781062_o.jpg)
 
-O [**naruto**](http://naruto.oasgames.com/pt/), Jogo do Naruto, convida você a participar. Para agradecer o apoio de todos, nós preparamos um pacote especial para os jogadores novatos. Faça login agora e recrute todos os membros do time sete! 
+O [**Naruto**](http://naruto.oasgames.com/pt/), Jogo do Naruto, convida você a participar. Para agradecer o apoio de todos, nós preparamos um pacote especial para os jogadores novatos. Faça login agora e recrute todos os membros do time sete! 
 
 Passo-a-passo
 
