@@ -2,7 +2,7 @@ Vocês sabiam que Orochimaru possui não um, mas quatro Kekkei Genkai? Siiim, di
 
 ![Orochimaru Ninja ](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xlp1/t31.0-8/14706989_1687352971577824_7350270529306708299_o.jpg)
 
-Acesse [jogo naruto](http://naruto.oasgames.com/pt/) e utilize você também o Kekkei Genkai!
+Acesse [**jogo naruto**](http://naruto.oasgames.com/pt/) e utilize você também o Kekkei Genkai!
 
 Comemorando o mês de aniversário do maior antagonista de Naruto durante a série clássica, Orochimaru, prepare-se para o evento, Visita Caverna Ryuchi.
 
